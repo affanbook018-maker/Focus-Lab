@@ -1,0 +1,117 @@
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 2
+Username: zed_01
+Password: ********
+Account created.
+
+First we need some answers about your habits.
+
+=== Habit questionnaire (6 questions) ===
+Q1. Hours you study on a normal day
+    Answer [0-16]: 0
+Q2. Hours per day on your phone
+    Answer [0-16]: 0
+Q3. Hours of sleep you usually get
+    Answer [3-12]: 8
+Q4. While studying, how often do you check your phone? (1 = never ... 5 = almost constantly)
+    Answer [1-5]: 1
+Q5. How often do notifications pull you away? (1 = never ... 5 = almost constantly)
+    Answer [1-5]: 1
+Q6. How often does your mind wander when you read or listen? (1 = never ... 5 = almost constantly)
+    Answer [1-5]: 1
+
+Saved. Habit risk 0/100 -> level Mild.
+
+===== Focus Lab - zed_01 =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 2
+
+Which game?
+  1) Digit Recall
+  2) Reaction Test
+  0) Back
+Choice [0-2]: 2
+
+*** Reaction Test - difficulty tier 3 of 3 ***
+When GO appears, press Enter as fast as you can.
+Press Enter to start...
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Get ready...
+>>> GO! <<<
+
+  0 ms  (too fast, that was a guess - 0 points)
+
+Score: 0/100
+Saved to your history at 2026-12-16 00:25:12.
+
+===== Focus Lab - zed_01 =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 
+  Not valid. Type a whole number from 0 to 4.
+Choice [0-4]: 3
+
+=== History for zed_01 ===
+Date        Time      Game           Tier  Score
+2026-12-16  00:25:12  Reaction Test  3     0
+
+===== Focus Lab - zed_01 =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 0
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 0
+Goodbye.

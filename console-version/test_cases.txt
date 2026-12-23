@@ -1,0 +1,16 @@
+Focus Lab - test cases (Assignment 3)
+The runs were done with: focuslab.exe --test. The full output is in the evidence folder.
+
+No  Test case                                          Expected                                   Observed (file)                           Result
+--  -------------------------------------------------  -----------------------------------------  ----------------------------------------  ------
+1   Normal: answers 6, 6, 6, 4, 4, 4                   risk score and level saved                 risk 67, level High, saved (run1)         Pass
+2   Invalid: "abc" and 17 for a 0-16 question          rejected, same question asked again        both rejected, 6 accepted (run1)          Pass
+3   Boundary: 0 accepted, 17 rejected (range 0-16)     0 ok, 17 not ok                            0 accepted in run3, 17 rejected in run1   Pass
+4   Empty input at a menu                              rejected, asks again                       "Not valid" shown (run3)                  Pass
+5   Normal game: Digit Recall, 4 of 5 correct          score 80, saved with exact time            80 saved at 00:25:12 (run1, results.txt)  Pass
+6   Invalid game input: "74x" in Digit Recall          rejected, round asked again                "Digits only" shown, 74892 accepted (run1) Pass
+7   Invalid registration: name "ab", password "abc"    refused with message                       both refused (run1)                       Pass
+8   Wrong password at login                            refused                                    "Incorrect username or password" (run2)   Pass
+9   Persistence: close program, start again, log in    old result and time are shown again        same line 00:25:12 shown in history (run2) Pass
+10  Two modules together: game result changes plan     level goes from High to Moderate           "level Moderate (36)" after 80 score      Pass
+11  Boundary game: Enter pressed at once (0 ms)        round counted as a guess, 0 points         session score 0/100 (run3)                Pass

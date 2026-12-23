@@ -1,0 +1,15 @@
+# never commit saved accounts, scores or build leftovers
+data/*.db
+data/*.db-*
+data/users.txt
+data/answers.txt
+data/results.txt
+**/legacy_csv_backup/
+**/sample_run/
+**/sample_data/
+node_modules/
+.env
+*.log
+*.pdf
+*.docx
+console-version/focuslab.exe

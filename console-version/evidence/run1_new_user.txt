@@ -1,0 +1,167 @@
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 2
+Username: ab
+Password: ********
+Username must be 3 to 16 characters.
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 2
+Username: sara_k
+Password: ********
+Password needs at least 6 characters, with no spaces and no '|'.
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 2
+Username: sara_k
+Password: ********
+Account created.
+
+First we need some answers about your habits.
+
+=== Habit questionnaire (6 questions) ===
+Q1. Hours you study on a normal day
+    Answer [0-16]: 6
+Q2. Hours per day on your phone
+    Answer [0-16]: abc
+  Not valid. Type a whole number from 0 to 16.
+    Answer [0-16]: 17
+  Not valid. Type a whole number from 0 to 16.
+    Answer [0-16]: 6
+Q3. Hours of sleep you usually get
+    Answer [3-12]: 6
+Q4. While studying, how often do you check your phone? (1 = never ... 5 = almost constantly)
+    Answer [1-5]: 4
+Q5. How often do notifications pull you away? (1 = never ... 5 = almost constantly)
+    Answer [1-5]: 4
+Q6. How often does your mind wander when you read or listen? (1 = never ... 5 = almost constantly)
+    Answer [1-5]: 4
+
+Saved. Habit risk 67/100 -> level High.
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 2
+
+Which game?
+  1) Digit Recall
+  2) Reaction Test
+  0) Back
+Choice [0-2]: 1
+
+*** Digit Recall - difficulty tier 1 of 3 ***
+Digits appear for 4 second(s), then you type them back.
+Press Enter to start...
+
+--------
+Round 1 of 5
+
+    250
+
+--------
+Type the 3 digits: 250
+  Correct!
+
+--------
+Round 2 of 5
+
+    1624
+
+--------
+Type the 4 digits: 1624
+  Correct!
+
+--------
+Round 3 of 5
+
+    74892
+
+--------
+Type the 5 digits: 74x
+  Digits only (0-9).
+Type the 5 digits: 74892
+  Correct!
+
+--------
+Round 4 of 5
+
+    125392
+
+--------
+Type the 6 digits: 125390
+  Wrong, it was 125392.
+
+--------
+Round 5 of 5
+
+    2055248
+
+--------
+Type the 7 digits: 2055248
+  Correct!
+
+Score: 80/100
+Saved to your history at 2026-12-16 00:25:12.
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 3
+
+=== History for sara_k ===
+Date        Time      Game           Tier  Score
+2026-12-16  00:25:12  Digit Recall   1     80
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 1
+
+=== Your plan ===
+Habit risk 67/100, recent game risk 20/100  ->  level Moderate (36)
+Plan: weekly plan, started 2026-12-16.
+Days 1-6 of each week: 2 sessions a day. Day 7: rest.
+
+Today is day 1:
+  [x] Digit Recall
+  [ ] Reaction Test
+
+Tips:
+  - Keep your phone in another room while studying.
+  - Cut your screen time by 30 minutes this week.
+  - Aim for 7 to 8 hours of sleep; attention drops fast without it.
+  - Study in 25-minute blocks with 5-minute breaks.
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 0
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 0
+Goodbye.

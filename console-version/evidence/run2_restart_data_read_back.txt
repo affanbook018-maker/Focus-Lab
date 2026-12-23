@@ -1,0 +1,68 @@
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 1
+Username: sara_k
+Password: ********
+Incorrect username or password.
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 1
+Username: sara_k
+Password: ********
+Logged in.
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 3
+
+=== History for sara_k ===
+Date        Time      Game           Tier  Score
+2026-12-16  00:25:12  Digit Recall   1     80
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 1
+
+=== Your plan ===
+Habit risk 67/100, recent game risk 20/100  ->  level Moderate (36)
+Plan: weekly plan, started 2026-12-16.
+Days 1-6 of each week: 2 sessions a day. Day 7: rest.
+
+Today is day 1:
+  [x] Digit Recall
+  [ ] Reaction Test
+
+Tips:
+  - Keep your phone in another room while studying.
+  - Cut your screen time by 30 minutes this week.
+  - Aim for 7 to 8 hours of sleep; attention drops fast without it.
+  - Study in 25-minute blocks with 5-minute breaks.
+
+===== Focus Lab - sara_k =====
+  1) My plan and today's tasks
+  2) Play a game
+  3) Game history
+  4) Retake questionnaire
+  0) Log out
+Choice [0-4]: 0
+
+===== Focus Lab =====
+  1) Log in
+  2) Create account
+  0) Exit
+Choice [0-2]: 0
+Goodbye.

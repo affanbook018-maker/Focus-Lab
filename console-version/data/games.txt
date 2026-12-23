@@ -1,0 +1,10 @@
+# Settings for the two games, one line per game and difficulty tier
+# game|tier|rounds|a|b
+# recall   : a = digits in round 1 (one more each round), b = seconds the digits stay on screen
+# reaction : a = shortest wait before GO in ms, b = longest wait before GO in ms
+recall|1|5|3|4
+recall|2|5|4|3
+recall|3|6|5|2
+reaction|1|5|1500|3500
+reaction|2|6|1200|4500
+reaction|3|8|1000|5500
